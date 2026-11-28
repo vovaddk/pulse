@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- @include head -->
+<title>Schedule · PULSE 2027 (fictional festival)</title>
+<meta name="description" content="The PULSE 2027 timetable: every set on every stage, Friday to Sunday. Filter by stage and star sets to build your own schedule (fictional festival).">
+<meta property="og:title" content="Schedule · PULSE 2027">
+<script type="module" src="/src/pages/schedule.ts"></script>
+</head>
+<body data-page="schedule" data-day="fri">
+<!-- @include header -->
+<main id="main" class="page">
+  <header class="pagehead">
+    <h1 class="pagehead__title" style="--fit:15.4"><op class="stretch">Schedule</op></h1>
+    <div class="pagehead__side">
+      <p class="pagehead__lede">Twelve noon to six in the morning, four stages a day. Star the sets you want; PULSE warns you when two of them clash.</p>
+    </div>
+  </header>
+
+  <section class="ttsheet" aria-label="Timetable">
+    <!-- @render schedule -->
+  </section>
+
+  <aside class="mine" aria-labelledby="mine-h" data-mine>
+    <div class="mine__head">
+      <h2 id="mine-h" class="mine__title" tabindex="-1"><op>My schedule</op></h2>
+      <button type="button" class="btn btn--line" data-mine-clear hidden>Clear all stars</button>
+    </div>
+    <p class="mine__empty" data-mine-empty>Nothing starred yet. Tap the star on any set and it lands here, sorted by day and time.</p>
+    <ol class="mine__list" data-mine-list></ol>
+  </aside>
+</main>
+<!-- @include footer -->
+</body>
+</html>

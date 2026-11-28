@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T13:35:56.979Z",
+  "title": "Design System: PULSE",
+  "extensions": {
+    "colorMeta": {
+      "stock": {
+        "role": "neutral",
+        "displayName": "Copier Stock",
+        "canonical": "oklch(96.2% 0.006 84.6)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252524",
+          "#434240",
+          "#62615f",
+          "#838280",
+          "#a6a5a2",
+          "#cbc9c5",
+          "#efeeec"
+        ]
+      },
+      "desk": {
+        "role": "neutral",
+        "displayName": "Grey Desk",
+        "canonical": "oklch(82.1% 0.013 86.8)",
+        "tonalRamp": [
+          "#0c0b0a",
+          "#262521",
+          "#44423d",
+          "#63615b",
+          "#85827b",
+          "#a8a59d",
+          "#cdc9c0",
+          "#f0eeea"
+        ]
+      },
+      "desk-deep": {
+        "role": "neutral",
+        "displayName": "Deep Desk",
+        "canonical": "oklch(75.8% 0.016 86.4)",
+        "tonalRamp": [
+          "#0c0b09",
+          "#272520",
+          "#44423c",
+          "#646159",
+          "#868279",
+          "#a9a59a",
+          "#cdc9be",
+          "#f0eee9"
+        ]
+      },
+      "black": {
+        "role": "primary",
+        "displayName": "Riso Black (key plate)",
+        "canonical": "oklch(21.8% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "black-soft": {
+        "role": "neutral",
+        "displayName": "Soft Black",
+        "canonical": "oklch(34.2% 0.004 67.7)",
+        "tonalRamp": [
+          "#0c0b0a",
+          "#262523",
+          "#444240",
+          "#63615f",
+          "#848280",
+          "#a6a5a3",
+          "#cac9c7",
+          "#efeeee"
+        ]
+      },
+      "pink": {
+        "role": "secondary",
+        "displayName": "Fluorescent Pink",
+        "canonical": "oklch(69.3% 0.236 350.2)",
+        "tonalRamp": [
+          "#1c000f",
+          "#51002e",
+          "#7c004e",
+          "#aa1570",
+          "#d93394",
+          "#ff56b8",
+          "#ff89db",
+          "#ffd6f7"
+        ]
+      },
+      "yellow": {
+        "role": "secondary",
+        "displayName": "Fluorescent Yellow",
+        "canonical": "oklch(92.1% 0.193 102.2)",
+        "tonalRamp": [
+          "#0e0b00",
+          "#2d2500",
+          "#4d4300",
+          "#6f6200",
+          "#938400",
+          "#b9a700",
+          "#e1cc00",
+          "#fbf2a7"
+        ]
+      },
+      "blue": {
+        "role": "secondary",
+        "displayName": "Riso Blue",
+        "canonical": "oklch(55.4% 0.141 245.5)",
+        "tonalRamp": [
+          "#000c1d",
+          "#002653",
+          "#00457c",
+          "#0066a7",
+          "#2c88cd",
+          "#60aceb",
+          "#8ed0ff",
+          "#d6f2ff"
+        ]
+      },
+      "green": {
+        "role": "secondary",
+        "displayName": "Riso Green",
+        "canonical": "oklch(64.5% 0.164 153.6)",
+        "tonalRamp": [
+          "#001003",
+          "#003206",
+          "#00531f",
+          "#007738",
+          "#009c53",
+          "#45c077",
+          "#7ce3a0",
+          "#d1fbdc"
+        ]
+      },
+      "orange": {
+        "role": "secondary",
+        "displayName": "Fluorescent Orange",
+        "canonical": "oklch(72.6% 0.170 21.0)",
+        "tonalRamp": [
+          "#190405",
+          "#4a050e",
+          "#742025",
+          "#9f3a3f",
+          "#cd565a",
+          "#fd7376",
+          "#ff9e9e",
+          "#ffdddb"
+        ]
+      },
+      "key-fri": {
+        "role": "primary",
+        "displayName": "Friday Key (deep magenta)",
+        "canonical": "oklch(56.1% 0.230 355.6)",
+        "tonalRamp": [
+          "#1f000c",
+          "#580028",
+          "#850046",
+          "#b40066",
+          "#de2e87",
+          "#ff66aa",
+          "#ff95cd",
+          "#ffdaf0"
+        ]
+      },
+      "key-sat": {
+        "role": "primary",
+        "displayName": "Saturday Key (deep ultramarine)",
+        "canonical": "oklch(31.4% 0.166 263.4)",
+        "tonalRamp": [
+          "#000728",
+          "#001170",
+          "#123893",
+          "#365caf",
+          "#5b80cb",
+          "#83a4e7",
+          "#acc9ff",
+          "#e2efff"
+        ]
+      },
+      "key-sun": {
+        "role": "primary",
+        "displayName": "Sunday Key (deep forest)",
+        "canonical": "oklch(36.6% 0.089 156.0)",
+        "tonalRamp": [
+          "#000f05",
+          "#003013",
+          "#074f2d",
+          "#386f4e",
+          "#5f8f71",
+          "#87b195",
+          "#afd4bb",
+          "#e4f3e9"
+        ]
+      },
+      "stock-dim": {
+        "role": "neutral",
+        "displayName": "Dim Stock",
+        "canonical": "oklch(87.6% 0.010 87.5)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#262523",
+          "#43423f",
+          "#63615d",
+          "#84827d",
+          "#a7a59f",
+          "#ccc9c2",
+          "#f0eeeb"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Wordmark, day names, fitted page titles, 404 code; container-sized in cqi."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles, closer, ticket tiers, footer slogan."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Stage, card, info and schedule names."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text and ledes, 44-62ch."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Ink-block and line buttons."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Every fact: nav, chips, stubs, dates, times, prices. Uppercase, tabular."
+      },
+      "label-small": {
+        "displayName": "Label Small",
+        "purpose": "Label-grid terms and tight captions."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sheet",
+        "value": "0 1px 1px rgb(40 30 20 / 0.12), 0 10px 30px -8px rgb(40 30 20 / 0.35)",
+        "purpose": "Base flyer sheet on the desk."
+      },
+      {
+        "name": "sheet-tight",
+        "value": "0 10px 30px -10px rgb(40 30 20 / 0.4)",
+        "purpose": "Poster, ticket, stages, schedule and info sheets."
+      },
+      {
+        "name": "card",
+        "value": "0 6px 18px -10px rgb(40 30 20 / 0.5)",
+        "purpose": "Small A-Z artist cards."
+      },
+      {
+        "name": "dealt",
+        "value": "0 1px 1px rgb(40 30 20 / 0.12), 0 -6px 30px -12px rgb(40 30 20 / 0.35), 0 14px 34px -12px rgb(40 30 20 / 0.45)",
+        "purpose": "Sticky day flyers dealt over one another."
+      },
+      {
+        "name": "held-print",
+        "value": "0 14px 30px -12px rgb(40 30 20 / 0.55)",
+        "purpose": "Floating line-up preview print."
+      },
+      {
+        "name": "focus",
+        "value": "outline: 3px solid #1a1a1a; outline-offset: 3px; box-shadow: 0 0 0 6px #ffe800",
+        "purpose": "Global focus ring; outline turns stock on black sheets."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-ink",
+        "value": "cubic-bezier(0.19, 1, 0.22, 1)",
+        "purpose": "Out-expo: plates, presses, cards. Ink settles, it does not bounce."
+      },
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Entrances, nav underline, page feed-in."
+      },
+      {
+        "name": "press",
+        "value": "0.35s",
+        "purpose": "Button lift/press and plate slide."
+      },
+      {
+        "name": "sheet-out",
+        "value": "0.32s cubic-bezier(0.5, 0, 0.75, 0); translate 0 8vh, rotate 1.5deg",
+        "purpose": "Old page leaves downward (view transition)."
+      },
+      {
+        "name": "sheet-in",
+        "value": "0.55s ease-out 0.08s; from translate 0 -12vh, rotate -2deg",
+        "purpose": "New page feeds in from the top."
+      },
+      {
+        "name": "registration-spring",
+        "value": "k 90, damping 0.82 of critical, ~450ms settle; --drift clamped to ±16, --stretch to -34..30",
+        "purpose": "Scroll velocity and cursor misregister plates and stretch type, then spring back. Off under reduced motion or Still."
+      },
+      {
+        "name": "tape",
+        "value": "70s linear infinite (alt 85s reversed)",
+        "purpose": "Marquee tape travel; static when still."
+      },
+      {
+        "name": "set-letter",
+        "value": "0.9s ease-out, 0.07s stagger",
+        "purpose": "Hero letters hand-set once on load."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "list",
+        "value": "560px"
+      },
+      {
+        "name": "timetable-list",
+        "value": "720px"
+      },
+      {
+        "name": "mobile",
+        "value": "900px"
+      },
+      {
+        "name": "stages-compact",
+        "value": "1100px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Primary action: a black ink block with a misregistered --ink-a plate printed beneath.",
+      "html": "<a class=\"ds-btn-ink\" href=\"#\">Get tickets</a>",
+      "css": ":host{--stock:#f4f2ee;--black:#1a1a1a;--ink-a:#ff48b0;--ink-b:#ffe800;--ink-key:#d1007a;--ease-ink:cubic-bezier(0.19,1,0.22,1);--pill-ink:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='40' viewBox='0 0 60 40'%3E%3Cg fill='none' stroke='%231a1a1a' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke-width='2.4' d='M20.4 2.4C30 1.8 39.6 2.6 40.8 2.3c10.6-.3 17.1 7 16.9 17.8.2 10.6-6.4 17.5-16.9 17.4-9.8.4-12.4-.3-21.1.1C9 38 2.3 30.7 2.5 19.8 2.2 9.3 9.6 2.2 20.4 2.4z'/%3E%3Cpath stroke-width='1.1' opacity='.45' d='M21 3.4c9.4-.8 18.6.2 19.9 0 9.8-.1 15.9 6.6 15.7 16.6.3 9.7-5.9 16.3-15.6 16.4-9.2.2-12.3-.4-20.5 0C10.2 36.8 3.6 30 3.6 20 3.4 10.1 10.6 3.2 21 3.4z'/%3E%3C/g%3E%3C/svg%3E\");} .ds-btn-ink{position:relative;isolation:isolate;display:inline-flex;align-items:center;min-height:3rem;padding:.75em 1.35em .8em;background:var(--black);color:var(--stock);font-family:Anybody,'Arial Narrow',sans-serif;font-weight:800;font-stretch:118%;font-size:1.125rem;line-height:1.05;text-decoration:none;transition:translate .35s var(--ease-ink);} .ds-btn-ink::before{content:'';position:absolute;inset:0;z-index:-1;background:var(--ink-a);mix-blend-mode:multiply;translate:.4rem .35rem;transition:translate .35s var(--ease-ink);} .ds-btn-ink:hover{translate:-.12rem -.12rem;} .ds-btn-ink:hover::before{translate:.6rem .55rem;} .ds-btn-ink:active{translate:.15rem .15rem;} .ds-btn-ink:active::before{translate:.1rem .1rem;} .ds-btn-ink:focus-visible{outline:3px solid var(--black);outline-offset:3px;box-shadow:0 0 0 6px var(--ink-b);}"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Secondary action: a 2.5px inset black rule, filled with --ink-b on hover.",
+      "html": "<button class=\"ds-btn-line\">Play the loop</button>",
+      "css": ":host{--stock:#f4f2ee;--black:#1a1a1a;--ink-a:#ff48b0;--ink-b:#ffe800;--ink-key:#d1007a;--ease-ink:cubic-bezier(0.19,1,0.22,1);--pill-ink:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='40' viewBox='0 0 60 40'%3E%3Cg fill='none' stroke='%231a1a1a' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke-width='2.4' d='M20.4 2.4C30 1.8 39.6 2.6 40.8 2.3c10.6-.3 17.1 7 16.9 17.8.2 10.6-6.4 17.5-16.9 17.4-9.8.4-12.4-.3-21.1.1C9 38 2.3 30.7 2.5 19.8 2.2 9.3 9.6 2.2 20.4 2.4z'/%3E%3Cpath stroke-width='1.1' opacity='.45' d='M21 3.4c9.4-.8 18.6.2 19.9 0 9.8-.1 15.9 6.6 15.7 16.6.3 9.7-5.9 16.3-15.6 16.4-9.2.2-12.3-.4-20.5 0C10.2 36.8 3.6 30 3.6 20 3.4 10.1 10.6 3.2 21 3.4z'/%3E%3C/g%3E%3C/svg%3E\");} .ds-btn-line{display:inline-flex;align-items:center;min-height:3rem;padding:.75em 1.35em .8em;border:0;background:transparent;color:var(--black);box-shadow:inset 0 0 0 2.5px var(--black);font-family:Anybody,'Arial Narrow',sans-serif;font-weight:800;font-stretch:118%;font-size:1.125rem;line-height:1.05;cursor:pointer;} .ds-btn-line:hover{background:color-mix(in srgb,var(--ink-b) 70%,var(--stock));} .ds-btn-line:focus-visible{outline:3px solid var(--black);outline-offset:3px;box-shadow:0 0 0 6px var(--ink-b);}"
+    },
+    {
+      "name": "Hand-inked Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Filter and day chips: felt-tip pill outline, --ink-b when selected.",
+      "html": "<button class=\"ds-chip\" aria-pressed=\"false\">Foundry</button><button class=\"ds-chip\" aria-pressed=\"true\">Tide</button>",
+      "css": ":host{--stock:#f4f2ee;--black:#1a1a1a;--ink-a:#ff48b0;--ink-b:#ffe800;--ink-key:#d1007a;--ease-ink:cubic-bezier(0.19,1,0.22,1);--pill-ink:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='40' viewBox='0 0 60 40'%3E%3Cg fill='none' stroke='%231a1a1a' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke-width='2.4' d='M20.4 2.4C30 1.8 39.6 2.6 40.8 2.3c10.6-.3 17.1 7 16.9 17.8.2 10.6-6.4 17.5-16.9 17.4-9.8.4-12.4-.3-21.1.1C9 38 2.3 30.7 2.5 19.8 2.2 9.3 9.6 2.2 20.4 2.4z'/%3E%3Cpath stroke-width='1.1' opacity='.45' d='M21 3.4c9.4-.8 18.6.2 19.9 0 9.8-.1 15.9 6.6 15.7 16.6.3 9.7-5.9 16.3-15.6 16.4-9.2.2-12.3-.4-20.5 0C10.2 36.8 3.6 30 3.6 20 3.4 10.1 10.6 3.2 21 3.4z'/%3E%3C/g%3E%3C/svg%3E\");} .ds-chip{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1rem;margin:.2rem;border:2px solid transparent;border-image:var(--pill-ink) 20 / 20px / 0 stretch;border-radius:999px;background:transparent;color:var(--black);font-family:'Martian Mono',ui-monospace,Consolas,monospace;font-weight:700;font-size:.8125rem;line-height:1;text-transform:uppercase;letter-spacing:.04em;cursor:pointer;transition:background-color .2s;} .ds-chip:hover{background:color-mix(in srgb,var(--ink-b) 45%,transparent);} .ds-chip[aria-pressed='true']{background:var(--ink-b);} .ds-chip:focus-visible{outline:3px solid var(--black);outline-offset:3px;box-shadow:0 0 0 6px var(--ink-b);}"
+    },
+    {
+      "name": "Tear-off Stub",
+      "kind": "custom",
+      "refersTo": "stub",
+      "description": "Signature: --ink-b ticket stub with punched perforation, serial and barcode.",
+      "html": "<div class=\"ds-stub\"><p>Nº 004127<br>Admit one</p><p class=\"ds-stub__from\">Weekend from €219</p><span class=\"ds-barcode\"></span></div>",
+      "css": ":host{--stock:#f4f2ee;--black:#1a1a1a;--ink-a:#ff48b0;--ink-b:#ffe800;--ink-key:#d1007a;--ease-ink:cubic-bezier(0.19,1,0.22,1);--pill-ink:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='40' viewBox='0 0 60 40'%3E%3Cg fill='none' stroke='%231a1a1a' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke-width='2.4' d='M20.4 2.4C30 1.8 39.6 2.6 40.8 2.3c10.6-.3 17.1 7 16.9 17.8.2 10.6-6.4 17.5-16.9 17.4-9.8.4-12.4-.3-21.1.1C9 38 2.3 30.7 2.5 19.8 2.2 9.3 9.6 2.2 20.4 2.4z'/%3E%3Cpath stroke-width='1.1' opacity='.45' d='M21 3.4c9.4-.8 18.6.2 19.9 0 9.8-.1 15.9 6.6 15.7 16.6.3 9.7-5.9 16.3-15.6 16.4-9.2.2-12.3-.4-20.5 0C10.2 36.8 3.6 30 3.6 20 3.4 10.1 10.6 3.2 21 3.4z'/%3E%3C/g%3E%3C/svg%3E\");} .ds-stub{position:relative;display:flex;flex-direction:column;gap:1rem;width:14rem;padding:1.25rem;background:var(--ink-b);color:var(--black);font-family:'Martian Mono',ui-monospace,Consolas,monospace;font-weight:700;font-size:.8125rem;line-height:1.35;text-transform:uppercase;letter-spacing:.04em;} .ds-stub p{margin:0;} .ds-stub::before{content:'';position:absolute;top:0;bottom:0;left:-6px;width:12px;background:radial-gradient(circle at 6px 8px,var(--stock) 3.2px,transparent 3.8px) 0 0/12px 16px repeat-y;} .ds-stub__from{text-transform:none;letter-spacing:0;font-size:.875rem;} .ds-barcode{display:block;height:3.5rem;background:repeating-linear-gradient(90deg,var(--black) 0 3px,transparent 3px 5px,var(--black) 5px 6px,transparent 6px 10px,var(--black) 10px 14px,transparent 14px 16px);}"
+    },
+    {
+      "name": "Overprint Headline",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Signature: key copy in --ink-key with --ink-a and --ink-b plates multiplied and misregistered.",
+      "html": "<h2 class=\"ds-op\"><span class=\"ds-op__a\" aria-hidden=\"true\">Three inks</span><span class=\"ds-op__b\" aria-hidden=\"true\">Three inks</span><span class=\"ds-op__k\">Three inks</span></h2>",
+      "css": ":host{--stock:#f4f2ee;--black:#1a1a1a;--ink-a:#ff48b0;--ink-b:#ffe800;--ink-key:#d1007a;--ease-ink:cubic-bezier(0.19,1,0.22,1);--pill-ink:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='40' viewBox='0 0 60 40'%3E%3Cg fill='none' stroke='%231a1a1a' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke-width='2.4' d='M20.4 2.4C30 1.8 39.6 2.6 40.8 2.3c10.6-.3 17.1 7 16.9 17.8.2 10.6-6.4 17.5-16.9 17.4-9.8.4-12.4-.3-21.1.1C9 38 2.3 30.7 2.5 19.8 2.2 9.3 9.6 2.2 20.4 2.4z'/%3E%3Cpath stroke-width='1.1' opacity='.45' d='M21 3.4c9.4-.8 18.6.2 19.9 0 9.8-.1 15.9 6.6 15.7 16.6.3 9.7-5.9 16.3-15.6 16.4-9.2.2-12.3-.4-20.5 0C10.2 36.8 3.6 30 3.6 20 3.4 10.1 10.6 3.2 21 3.4z'/%3E%3C/g%3E%3C/svg%3E\");} .ds-op{position:relative;display:inline-block;margin:0;font-family:Anybody,'Arial Narrow',sans-serif;font-weight:900;font-stretch:125%;font-size:3.5rem;line-height:.92;letter-spacing:-.03em;text-transform:uppercase;} .ds-op__k{position:relative;color:var(--ink-key);} .ds-op__a,.ds-op__b{position:absolute;inset:0;mix-blend-mode:multiply;pointer-events:none;} .ds-op__a{color:var(--ink-a);translate:-.045em .03em;transition:translate .5s var(--ease-ink);} .ds-op__b{color:var(--ink-b);translate:.05em -.025em;transition:translate .5s var(--ease-ink);} .ds-op:hover .ds-op__a{translate:-.09em .05em;} .ds-op:hover .ds-op__b{translate:.1em -.05em;}"
+    },
+    {
+      "name": "Star Toggle",
+      "kind": "button",
+      "refersTo": "star",
+      "description": "Adds a set to My schedule; pressed prints the star in --ink-b on black.",
+      "html": "<button class=\"ds-star\" aria-pressed=\"false\" aria-label=\"Add to my schedule\"><svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" aria-hidden=\"true\"><path d=\"M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z\"/></svg></button><button class=\"ds-star\" aria-pressed=\"true\" aria-label=\"Remove from my schedule\"><svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" aria-hidden=\"true\"><path d=\"M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z\"/></svg></button>",
+      "css": ":host{--stock:#f4f2ee;--black:#1a1a1a;--ink-a:#ff48b0;--ink-b:#ffe800;--ink-key:#d1007a;--ease-ink:cubic-bezier(0.19,1,0.22,1);--pill-ink:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='40' viewBox='0 0 60 40'%3E%3Cg fill='none' stroke='%231a1a1a' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke-width='2.4' d='M20.4 2.4C30 1.8 39.6 2.6 40.8 2.3c10.6-.3 17.1 7 16.9 17.8.2 10.6-6.4 17.5-16.9 17.4-9.8.4-12.4-.3-21.1.1C9 38 2.3 30.7 2.5 19.8 2.2 9.3 9.6 2.2 20.4 2.4z'/%3E%3Cpath stroke-width='1.1' opacity='.45' d='M21 3.4c9.4-.8 18.6.2 19.9 0 9.8-.1 15.9 6.6 15.7 16.6.3 9.7-5.9 16.3-15.6 16.4-9.2.2-12.3-.4-20.5 0C10.2 36.8 3.6 30 3.6 20 3.4 10.1 10.6 3.2 21 3.4z'/%3E%3C/g%3E%3C/svg%3E\");} .ds-star{display:inline-grid;place-items:center;width:2.75rem;height:2.75rem;margin:.2rem;padding:0;border:2px solid var(--black);border-radius:50%;background:var(--stock);cursor:pointer;transition:background-color .2s,scale .3s var(--ease-ink);} .ds-star svg{fill:transparent;stroke:var(--black);stroke-width:2;stroke-linejoin:round;} .ds-star:hover{background:color-mix(in srgb,var(--ink-b) 50%,var(--stock));} .ds-star[aria-pressed='true']{background:var(--black);} .ds-star[aria-pressed='true'] svg{fill:var(--ink-b);stroke:var(--ink-b);} .ds-star:active{scale:.9;} .ds-star:focus-visible{outline:3px solid var(--black);outline-offset:3px;box-shadow:0 0 0 6px var(--ink-b);}"
+    },
+    {
+      "name": "Label Grid",
+      "kind": "card",
+      "refersTo": "",
+      "description": "Ruled spec cells: mono term over tabular value.",
+      "html": "<dl class=\"ds-label\"><div><dt>Tempo</dt><dd>126 BPM</dd></div><div><dt>Key</dt><dd>A minor</dd></div><div><dt>Length</dt><dd>8 bars</dd></div></dl>",
+      "css": ":host{--stock:#f4f2ee;--black:#1a1a1a;--ink-a:#ff48b0;--ink-b:#ffe800;--ink-key:#d1007a;--ease-ink:cubic-bezier(0.19,1,0.22,1);--pill-ink:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='40' viewBox='0 0 60 40'%3E%3Cg fill='none' stroke='%231a1a1a' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke-width='2.4' d='M20.4 2.4C30 1.8 39.6 2.6 40.8 2.3c10.6-.3 17.1 7 16.9 17.8.2 10.6-6.4 17.5-16.9 17.4-9.8.4-12.4-.3-21.1.1C9 38 2.3 30.7 2.5 19.8 2.2 9.3 9.6 2.2 20.4 2.4z'/%3E%3Cpath stroke-width='1.1' opacity='.45' d='M21 3.4c9.4-.8 18.6.2 19.9 0 9.8-.1 15.9 6.6 15.7 16.6.3 9.7-5.9 16.3-15.6 16.4-9.2.2-12.3-.4-20.5 0C10.2 36.8 3.6 30 3.6 20 3.4 10.1 10.6 3.2 21 3.4z'/%3E%3C/g%3E%3C/svg%3E\");} .ds-label{display:grid;grid-template-columns:repeat(auto-fit,minmax(4.5rem,1fr));margin:0;max-width:26rem;border-top:2px solid var(--black);border-left:2px solid var(--black);color:var(--black);} .ds-label>div{padding:.45rem .6rem .5rem;border-right:2px solid var(--black);border-bottom:2px solid var(--black);} .ds-label dt{font-family:'Martian Mono',ui-monospace,Consolas,monospace;font-weight:600;font-size:.6875rem;line-height:1.2;text-transform:uppercase;letter-spacing:.08em;} .ds-label dd{margin:0;font-family:'Martian Mono',ui-monospace,Consolas,monospace;font-weight:700;font-size:.9375rem;line-height:1.25;font-variant-numeric:tabular-nums;}"
+    },
+    {
+      "name": "Masthead Nav",
+      "kind": "nav",
+      "refersTo": "masthead",
+      "description": "Sticky stock bar; hover draws an --ink-a bar, the current page sits on an --ink-b bar.",
+      "html": "<nav class=\"ds-mast\"><a class=\"ds-mast__logo\" href=\"#\">PULSE<span>/27</span></a><a href=\"#\">Line-up</a><a href=\"#\" aria-current=\"page\">Schedule</a><a href=\"#\">Tickets</a><a href=\"#\">Info</a></nav>",
+      "css": ":host{--stock:#f4f2ee;--black:#1a1a1a;--ink-a:#ff48b0;--ink-b:#ffe800;--ink-key:#d1007a;--ease-ink:cubic-bezier(0.19,1,0.22,1);--pill-ink:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='40' viewBox='0 0 60 40'%3E%3Cg fill='none' stroke='%231a1a1a' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke-width='2.4' d='M20.4 2.4C30 1.8 39.6 2.6 40.8 2.3c10.6-.3 17.1 7 16.9 17.8.2 10.6-6.4 17.5-16.9 17.4-9.8.4-12.4-.3-21.1.1C9 38 2.3 30.7 2.5 19.8 2.2 9.3 9.6 2.2 20.4 2.4z'/%3E%3Cpath stroke-width='1.1' opacity='.45' d='M21 3.4c9.4-.8 18.6.2 19.9 0 9.8-.1 15.9 6.6 15.7 16.6.3 9.7-5.9 16.3-15.6 16.4-9.2.2-12.3-.4-20.5 0C10.2 36.8 3.6 30 3.6 20 3.4 10.1 10.6 3.2 21 3.4z'/%3E%3C/g%3E%3C/svg%3E\");} .ds-mast{display:flex;align-items:center;gap:1.4rem;padding:.6rem 1.5rem;background:var(--stock);border-bottom:2px solid var(--black);color:var(--black);font-family:'Martian Mono',ui-monospace,Consolas,monospace;font-weight:700;font-size:.8125rem;line-height:1;text-transform:uppercase;letter-spacing:.06em;} .ds-mast a{position:relative;isolation:isolate;padding:.65rem 0;color:inherit;text-decoration:none;} .ds-mast__logo{font-family:Anybody,'Arial Narrow',sans-serif;font-weight:900;font-stretch:140%;font-size:1.55rem;letter-spacing:-.02em;text-transform:none;} .ds-mast__logo span{font-family:'Martian Mono',ui-monospace,Consolas,monospace;font-size:.8rem;color:var(--ink-key);letter-spacing:0;} .ds-mast a:not(.ds-mast__logo)::after{content:'';position:absolute;left:0;right:0;bottom:.3rem;height:.28rem;background:var(--ink-a);mix-blend-mode:multiply;transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.16,1,.3,1);} .ds-mast a:hover::after{transform:scaleX(1);} .ds-mast a[aria-current='page']::after{transform:scaleX(1);background:var(--ink-b);height:.55rem;bottom:.45rem;z-index:-1;} .ds-mast a:focus-visible{outline:3px solid var(--black);outline-offset:3px;box-shadow:0 0 0 6px var(--ink-b);}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Riso Flyer",
+    "overview": "Every surface is a printed sheet of cool copier stock lying slightly askew on a grey desk. There are no \"colours\" in this system, only inks and stock: one black key plate that carries all the text, and two fluorescent inks per festival day that overprint with multiply and sit a hair out of register. Images are halftone screens drawn on canvas, never photographs. Depth is paper on a desk, not interface layers.\n\nThe page is dense and loud like a flyer: condensed-to-expanded display type set at poster scale, monospaced typewriter labels for facts, ruled grids, tear-off stubs with perforations and barcodes, tape strips across the gutters. Motion is ink registration: scroll velocity and the cursor push the plates apart and stretch headlines on the width axis, then a spring pulls everything back into register. With reduced motion or the Still toggle, every plate sits in register and nothing travels.\n\nThe world explicitly refuses the black-screen, aftermovie-and-neon-glow festival page: no glass, no glow, no gradient-as-colour, no icon tiles.",
+    "keyCharacteristics": [
+      "Two fluorescent inks per day, switched by `data-day` (FRI pink + yellow, SAT blue + pink, SUN green + orange), always over the same stock and black key.",
+      "Overprint by `mix-blend-mode: multiply` with deliberate misregistration offsets.",
+      "Sheets tilted between -1.1deg and 1.2deg; they straighten to 0deg at 900px and below.",
+      "One variable display face (Anybody) driven on its width axis, one mono (Martian Mono) for every label.",
+      "Square-cut ink blocks for buttons; hand-inked pills only for chips and tags.",
+      "Grain on every sheet, a coarser grain on the desk."
+    ],
+    "rules": [
+      {
+        "name": "The Key Plate Rule",
+        "body": "Text is carried by the black key or the day's deep key ink. Fluorescent inks are for mass, overprint, fills and display-scale letters, never for small running text.",
+        "section": "colors"
+      },
+      {
+        "name": "The Day Ink Rule",
+        "body": "No component hard-codes pink, yellow, blue, green or orange. It asks for `--ink-a`, `--ink-b` or `--ink-key`, and the nearest `[data-day]` decides which drum is loaded.",
+        "section": "colors"
+      },
+      {
+        "name": "The Multiply Rule",
+        "body": "Where two inks meet they multiply; they never sit on top with opacity or a glow.",
+        "section": "colors"
+      },
+      {
+        "name": "The Width Axis Rule",
+        "body": "Hierarchy is set with font-stretch as much as size. Headliners condense, headings expand; do not fake width with letter-spacing or transforms.",
+        "section": "typography"
+      },
+      {
+        "name": "The Typewriter Rule",
+        "body": "Every fact (time, date, price, stage code, count) is Martian Mono, uppercase, tabular. Every name and claim is Anybody.",
+        "section": "typography"
+      },
+      {
+        "name": "The Desk Rule",
+        "body": "Content never floats on the bare page: it is printed on a sheet, a stub, a ticket or tape, and the desk shows around it.",
+        "section": "layout"
+      },
+      {
+        "name": "The Paper-Only Shadow Rule",
+        "body": "Only a whole sheet of paper casts a shadow, and only onto the desk. Buttons, chips and inner panels never carry drop shadows; the ink button's offset block is a misregistered colour plate, not a shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do print every surface on stock (`#f4f2ee`) with the grain texture, over the grey desk.",
+      "Do reach inks only through `--ink-a`, `--ink-b`, `--ink-key` under a `data-day` scope.",
+      "Do overprint with `mix-blend-mode: multiply` and offset plates by fractions of an em.",
+      "Do set every fact in Martian Mono uppercase with tabular numerals, and every name in Anybody on its width axis.",
+      "Do keep interactive targets at least 2.75rem and give focus a 3px black outline with a 6px yellow halo.",
+      "Do straighten tilted sheets to 0deg at 900px and below.",
+      "Do give every motion a still equivalent: plates in register, no marquee travel, no transitions under reduced motion or Still."
+    ],
+    "donts": [
+      "Don't use glass, glow, neon, gradient-as-colour fills or dark-mode festival chrome.",
+      "Don't set small running text in a fluorescent ink.",
+      "Don't round buttons, sheets or stubs; pills are for chips and tags only.",
+      "Don't put drop shadows on anything smaller than a sheet.",
+      "Don't use photographs or icon tiles; images are halftone screens, icons are inline SVG marks.",
+      "Don't flash: no full-field luminance change, never more than 3 per second."
+    ]
+  }
+}

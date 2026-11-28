@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- @include head -->
+<title>Tickets · PULSE 2027 (fictional festival)</title>
+<meta name="description" content="Ticket tiers for PULSE 2027, a fictional festival: day tickets, weekend tickets and weekend with camping. A design demo; nothing is for sale.">
+<meta property="og:title" content="Tickets · PULSE 2027">
+<script type="module" src="/src/pages/tickets.ts"></script>
+</head>
+<body data-page="tickets" data-day="fri">
+<!-- @include header -->
+<main id="main" class="page">
+  <header class="pagehead">
+    <h1 class="pagehead__title" style="--fit:18"><op class="stretch">Tickets</op></h1>
+    <div class="pagehead__side">
+      <p class="pagehead__lede">Three ways in. Every ticket is a wristband printed in the colour of its day. This is a design demo of a fictional festival: you can build an order, but nothing is sold or sent.</p>
+    </div>
+  </header>
+
+  <form class="tickets" data-tickets novalidate aria-describedby="demo-note">
+    <div class="tickets__list">
+      <article class="ticket tier" data-tier="day" data-price="89" aria-labelledby="t-day">
+        <div class="ticket__main">
+          <h2 id="t-day" class="tier__name"><op>Day ticket</op></h2>
+          <p class="tier__price"><span class="num">€89</span> <span>per person</span></p>
+          <ul class="tier__incl">
+            <li>One day, 12:00 to 06:00</li>
+            <li>All four stages that day</li>
+            <li>Wristband in the day's ink</li>
+          </ul>
+          <fieldset class="tier__days">
+            <legend>Which day?</legend>
+            <label class="chip"><input type="radio" name="day" value="fri" checked><span>Fri 18</span></label>
+            <label class="chip"><input type="radio" name="day" value="sat"><span>Sat 19</span></label>
+            <label class="chip"><input type="radio" name="day" value="sun"><span>Sun 20</span></label>
+          </fieldset>
+        </div>
+        <div class="ticket__stub">
+          <p class="stub__no">Nº D-0418</p>
+          <div class="stepper" role="group" aria-labelledby="t-day">
+            <button type="button" class="stepper__btn" data-step="-1" aria-label="Remove one day ticket">−</button>
+            <output class="stepper__qty num" data-qty aria-live="polite" aria-label="Day tickets">0</output>
+            <button type="button" class="stepper__btn" data-step="1" aria-label="Add one day ticket">+</button>
+          </div>
+          <span class="barcode" aria-hidden="true"></span>
+        </div>
+      </article>
+
+      <article class="ticket tier tier--featured" data-tier="weekend" data-price="219" aria-labelledby="t-weekend">
+        <div class="ticket__main">
+          <h2 id="t-weekend" class="tier__name"><op>Weekend</op></h2>
+          <p class="tier__price"><span class="num">€219</span> <span>per person</span></p>
+          <ul class="tier__incl">
+            <li>Friday noon to Monday sunrise</li>
+            <li>All stages, all three days</li>
+            <li>Re-entry any time with the wristband</li>
+          </ul>
+          <p class="tier__note">Most people come for the weekend.</p>
+        </div>
+        <div class="ticket__stub">
+          <p class="stub__no">Nº W-2027</p>
+          <div class="stepper" role="group" aria-labelledby="t-weekend">
+            <button type="button" class="stepper__btn" data-step="-1" aria-label="Remove one weekend ticket">−</button>
+            <output class="stepper__qty num" data-qty aria-live="polite" aria-label="Weekend tickets">0</output>
+            <button type="button" class="stepper__btn" data-step="1" aria-label="Add one weekend ticket">+</button>
+          </div>
+          <span class="barcode" aria-hidden="true"></span>
+        </div>
+      </article>
+
+      <article class="ticket tier" data-tier="camping" data-price="279" aria-labelledby="t-camp">
+        <div class="ticket__main">
+          <h2 id="t-camp" class="tier__name"><op>Weekend + camping</op></h2>
+          <p class="tier__price"><span class="num">€279</span> <span>per person</span></p>
+          <ul class="tier__incl">
+            <li>Everything in Weekend</li>
+            <li>A pitch at the Quayside camp, Thursday to Monday</li>
+            <li>Showers, lockers and a quiet field</li>
+          </ul>
+        </div>
+        <div class="ticket__stub">
+          <p class="stub__no">Nº C-0619</p>
+          <div class="stepper" role="group" aria-labelledby="t-camp">
+            <button type="button" class="stepper__btn" data-step="-1" aria-label="Remove one weekend plus camping ticket">−</button>
+            <output class="stepper__qty num" data-qty aria-live="polite" aria-label="Weekend plus camping tickets">0</output>
+            <button type="button" class="stepper__btn" data-step="1" aria-label="Add one weekend plus camping ticket">+</button>
+          </div>
+          <span class="barcode" aria-hidden="true"></span>
+        </div>
+      </article>
+    </div>
+
+    <aside class="order" aria-labelledby="order-h">
+      <h2 id="order-h" class="order__title">Your order</h2>
+      <p class="order__empty" data-order-empty>No tickets yet. Press the plus button on a ticket to add one.</p>
+      <ul class="order__lines" data-order-lines></ul>
+      <p class="order__total"><span>Total</span> <output class="num" data-total>€0</output></p>
+      <p class="order__limit" data-limit hidden>Eight tickets per order is the limit.</p>
+      <button type="submit" class="btn btn--ink order__go" aria-disabled="true" aria-describedby="demo-note"><span>Checkout</span></button>
+      <p id="demo-note" class="order__note">Checkout is switched off: PULSE is a fictional festival made for a design portfolio. Nothing is charged, stored or sent.</p>
+    </aside>
+  </form>
+</main>
+<!-- @include footer -->
+</body>
+</html>

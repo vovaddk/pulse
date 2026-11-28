@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- @include head -->
+<title>Line-up · PULSE 2027 (fictional festival)</title>
+<meta name="description" content="All 36 acts of PULSE 2027, a fictional electronic music festival: NOVA KAIRO, THE GLASSWORKS, Mira Okonkwo-Lind, VELVET STATIC and more, across three days and four stages.">
+<meta property="og:title" content="Line-up · PULSE 2027">
+<script type="module" src="/src/pages/lineup.ts"></script>
+</head>
+<body data-page="lineup" data-day="fri">
+<!-- @include header -->
+<main id="main" class="page">
+  <header class="pagehead">
+    <h1 class="pagehead__title" style="--fit:19.5"><op class="stretch">Line-up</op></h1>
+    <div class="pagehead__side">
+      <p class="pagehead__lede"><!-- @render act-count --> acts on four stages over three days. Point at a name, or tab to it, to pull its print.</p>
+      <div class="filters" role="group" aria-label="Show acts by day">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">All days</button>
+        <button type="button" class="chip" data-filter="fri" aria-pressed="false">Fri 18</button>
+        <button type="button" class="chip" data-filter="sat" aria-pressed="false">Sat 19</button>
+        <button type="button" class="chip" data-filter="sun" aria-pressed="false">Sun 20</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="poster" data-poster>
+    <!-- @render lineup-poster -->
+  </div>
+
+  <section class="index" aria-labelledby="index-h">
+    <h2 id="index-h" class="section-title"><op>Everyone,</op> <op>A to Z</op></h2>
+    <p class="section-lede">Star an act to add their set to My schedule. Stars are saved in this browser only.</p>
+    <ul class="cards" data-cards>
+      <!-- @render lineup-index -->
+    </ul>
+  </section>
+  <span class="preview" aria-hidden="true" data-preview-card><span class="portrait preview__print is-printed" data-portrait="" data-day="fri" style="aspect-ratio:3/4"><canvas class="portrait__a" width="240" height="320"></canvas><canvas class="portrait__b" width="240" height="320"></canvas></span><span class="preview__cap" data-preview-cap></span></span>
+</main>
+<!-- @include footer -->
+</body>
+</html>

@@ -1,0 +1,740 @@
+/* ── Hero: the flyer on the desk ──────────────────────────────────────── */
+.hero {
+  padding: clamp(0.75rem, 2.4vw, 2.25rem) var(--gutter) clamp(2rem, 4vw, 3.5rem);
+}
+.hero__flyer {
+  --stub: clamp(11rem, 17cqi, 17rem);
+  position: relative;
+  container-type: inline-size;
+  /* The whole flyer fits the first screen on desktop: width follows the viewport height. */
+  max-width: min(var(--sheet-max), calc((100svh - 6.5rem) * 1.5));
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.6fr) var(--stub);
+  grid-template-rows: auto auto 1fr;
+  column-gap: clamp(1rem, 3cqi, 3rem);
+  padding-left: clamp(1rem, 3cqi, 3rem);
+  overflow: hidden;
+  rotate: -1.1deg;
+}
+.hero__title {
+  grid-column: 1 / 3;
+  grid-row: 1;
+  position: relative;
+  z-index: 2;
+  margin-top: clamp(0.4rem, 1.4cqi, 1.5rem);
+  margin-left: -0.5cqi;
+  font-weight: 900;
+  font-size: 20.6cqi;
+  line-height: 0.8;
+  letter-spacing: -0.035em;
+  white-space: nowrap;
+}
+.hero__word {
+  display: flex;
+}
+.hero__l {
+  position: relative;
+  display: inline-block;
+  font-stretch: calc((112 + var(--stretch) * (1 - var(--n) * 0.18)) * 1%);
+}
+/* No key plate here: the word is pure overprint, two fluorescent plates and a slice of a third. */
+.hero__l > span,
+.hero__l::before,
+.hero__l::after {
+  mix-blend-mode: multiply;
+}
+.hero__l > span {
+  position: relative;
+  color: var(--ink-a);
+}
+.hero__l::before,
+.hero__l::after {
+  content: attr(data-l);
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.hero__l::after {
+  color: var(--ink-b);
+  translate: calc(0.035em + var(--drift) * 1.2px + var(--mx) * 6px) calc(0.025em + var(--drift) * 0.3px + var(--my) * 3px);
+}
+.hero__l::before {
+  color: var(--ink-c);
+  opacity: 0.42;
+  clip-path: inset(62% 0 0 0);
+  translate: calc(-0.012em - var(--drift) * 0.8px + var(--mx) * -4px) calc(-0.008em + var(--my) * -2px);
+}
+
+.hero__sun {
+  position: absolute;
+  z-index: 1;
+  top: -6cqi;
+  right: calc(var(--stub) + 2cqi);
+  width: 44cqi;
+  aspect-ratio: 1;
+  pointer-events: none;
+  /* A pre-JS halftone so the sun is there in the first frame. */
+  background: radial-gradient(circle at center, var(--ink-b) 0 34%, transparent 34.5%);
+  mix-blend-mode: multiply;
+}
+.hero__sun:has(canvas.is-live) {
+  background: none;
+}
+.sun {
+  width: 100%;
+  height: 100%;
+}
+
+.hero__strap {
+  grid-column: 1 / 3;
+  grid-row: 2;
+  position: relative;
+  z-index: 3;
+  justify-self: start;
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: clamp(0.75rem, 2.2cqi, 2rem);
+  background: var(--black);
+  color: var(--stock);
+  font: 700 clamp(0.75rem, 1.15cqi, 1.125rem) / 1 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+}
+.hero__strap span {
+  padding: 0.55em 0.9em 0.6em;
+}
+.hero__strap span + span {
+  border-left: 2px solid color-mix(in srgb, var(--stock) 35%, transparent);
+}
+
+/* Headliners stacked in falling sizes, each printed in its own day's inks. */
+.bill {
+  grid-column: 1;
+  grid-row: 3;
+  position: relative;
+  z-index: 3;
+  /* Names are sized against their own column, so they can never run into the dates. */
+  container-type: inline-size;
+  padding: clamp(0.75rem, 2cqi, 2rem) 0 clamp(1.25rem, 3cqi, 3rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+}
+.bill__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 1.2cqi;
+}
+.bill__row a {
+  text-decoration: none;
+  white-space: nowrap;
+  font-stretch: calc((76 + var(--stretch) * 0.6) * 1%);
+}
+.bill__row a:hover .op__k,
+.bill__row a:focus-visible .op__k {
+  color: var(--black);
+}
+.bill__row--1 { font-size: 19.4cqi; }
+.bill__row--2 { font-size: 13.8cqi; }
+.bill__row--3 { font-size: 10.6cqi; }
+.bill__row--4 { font-size: 13cqi; }
+.bill__when {
+  /* Always its own line, so the stack never re-wraps when a face loads. */
+  flex-basis: 100%;
+  margin: 0.2em 0 0.95em;
+  font: 700 clamp(0.6875rem, 2cqi, 0.9375rem) / 1 var(--mono);
+  letter-spacing: 0.08em;
+}
+.bill__rest {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2em 0.5em;
+  margin-top: 0.7em;
+  font-size: 5.3cqi;
+  font-weight: 800;
+  font-stretch: 112%;
+}
+.bill__rest a {
+  text-decoration: none;
+}
+.bill__rest a:hover {
+  text-decoration: underline;
+}
+.bill__rest a:last-child {
+  display: block;
+  flex-basis: 100%;
+  padding-block: 0.5em;
+  font-family: var(--mono);
+  font-size: 0.6em;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-decoration: underline;
+}
+.bill__plus {
+  color: var(--ink-a);
+}
+
+.hero__info {
+  grid-column: 2;
+  grid-row: 3;
+  position: relative;
+  z-index: 3;
+  align-self: start;
+  display: grid;
+  gap: 1.1rem;
+  padding-top: clamp(1rem, 2.5cqi, 2.5rem);
+  padding-bottom: 2rem;
+}
+.hero__dates {
+  font-weight: 900;
+  font-stretch: 120%;
+  font-size: clamp(1.4rem, 3.1cqi, 3.25rem);
+  line-height: 0.95;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+}
+.hero__site {
+  font: 700 clamp(0.875rem, 1.25cqi, 1.125rem) / 1.35 var(--mono);
+}
+.hero__stages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  border-top: 3px solid var(--black);
+  padding-top: 0.8rem;
+}
+.hero__stages li {
+  padding: 0.3rem 0.75rem;
+  border: 2px solid transparent;
+  border-image: var(--pill-ink) 20 / 14px / 0 stretch;
+  border-radius: 999px;
+  font: 700 0.75rem/1.1 var(--mono);
+  text-transform: uppercase;
+}
+.hero__stages li:nth-child(2) {
+  background: var(--ink-b);
+}
+.hero__play {
+  justify-self: start;
+}
+
+.hero__stub {
+  grid-column: 3;
+  grid-row: 1 / 4;
+  justify-content: flex-start;
+  padding-top: clamp(1.5rem, 4cqi, 4rem);
+}
+.stub__cta {
+  font-size: clamp(1.4rem, 2.6cqi, 2.6rem);
+  font-stretch: 105%;
+  padding: 0.6em 0.55em 0.65em;
+  rotate: -2deg;
+  justify-content: flex-start;
+  text-align: left;
+}
+.hero__stub .barcode {
+  margin-top: auto;
+}
+
+/* ── The loop ─────────────────────────────────────────────────────────── */
+.loop {
+  padding: clamp(3rem, 8vw, 7rem) var(--gutter) clamp(2rem, 5vw, 4rem);
+}
+.loop__sheet {
+  max-width: var(--sheet-max);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 4rem);
+  padding: clamp(1rem, 3vw, 3rem);
+  background: var(--grain), var(--stock);
+  box-shadow: 0 10px 30px -10px rgb(40 30 20 / 0.4);
+  rotate: 0.7deg;
+}
+.loop__visual {
+  aspect-ratio: 1;
+  background: radial-gradient(circle, var(--ink-a) 0 30%, transparent 30.5%);
+  mix-blend-mode: multiply;
+}
+.loop__visual:has(canvas.is-live) {
+  background: none;
+}
+.loop__notes {
+  display: grid;
+  gap: 1.4rem;
+  justify-items: start;
+}
+.loop__title {
+  font-weight: 900;
+  font-stretch: 125%;
+  font-size: clamp(2.4rem, 1rem + 4.4vw, 5.25rem);
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+}
+.loop__lede {
+  max-width: 46ch;
+  font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.3rem);
+}
+.loop__spec {
+  width: min(100%, 26rem);
+}
+.loop__controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.loop__note {
+  max-width: 50ch;
+  font: 500 0.8125rem/1.55 var(--mono);
+}
+
+/* ── Day flyers, dealt one on top of the other ────────────────────────── */
+.days {
+  max-width: var(--sheet-max);
+  margin-inline: auto;
+  padding: clamp(3rem, 8vw, 7rem) var(--gutter) clamp(4rem, 9vw, 8rem);
+}
+.days__stack {
+  display: grid;
+  gap: clamp(2rem, 6vw, 5rem);
+  margin-top: clamp(2rem, 5vw, 4rem);
+}
+.dayflyer {
+  position: sticky;
+  top: calc(5.5rem + var(--i) * 1.75rem);
+}
+.dayflyer__sheet {
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1.25rem 2rem;
+  padding: clamp(1rem, 3vw, 2.75rem);
+  background: var(--grain), var(--stock);
+  box-shadow:
+    0 1px 1px rgb(40 30 20 / 0.12),
+    0 -6px 30px -12px rgb(40 30 20 / 0.35),
+    0 14px 34px -12px rgb(40 30 20 / 0.45);
+  rotate: calc(-1deg + var(--i) * 1deg);
+}
+.dayflyer:nth-child(2) .dayflyer__sheet {
+  rotate: 1.2deg;
+}
+.dayflyer__head {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  border-bottom: 3px solid var(--black);
+  padding-bottom: 0.75rem;
+}
+.dayflyer__title {
+  --w: 140;
+  font-weight: 900;
+  font-size: clamp(4.5rem, 21cqi, 17rem);
+  line-height: 0.78;
+  letter-spacing: -0.04em;
+}
+.dayflyer__date {
+  display: grid;
+  justify-items: end;
+  gap: 0.2rem;
+  font: 700 clamp(0.8125rem, 0.7rem + 0.4vw, 1rem) / 1.25 var(--mono);
+  text-transform: uppercase;
+  text-align: right;
+}
+.dayflyer__date span:last-child {
+  margin-top: 0.4rem;
+  padding: 0.2rem 0.6rem;
+  background: var(--ink-b);
+}
+.dayflyer__tag {
+  grid-column: 1 / -1;
+  max-width: 30ch;
+  font-weight: 800;
+  font-stretch: 110%;
+  font-size: clamp(1.25rem, 1rem + 1.2vw, 2.1rem);
+  line-height: 1.1;
+}
+.dayflyer__body {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(12rem, 0.75fr) minmax(0, 1.25fr);
+  gap: clamp(1rem, 3vw, 3rem);
+  align-items: start;
+}
+.dayflyer__head-act {
+  display: grid;
+  gap: 0.6rem;
+  text-decoration: none;
+}
+.dayflyer__portrait {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 300 / 360;
+  background: color-mix(in srgb, var(--ink-b) 30%, var(--stock));
+}
+.dayflyer__name {
+  font-weight: 900;
+  font-stretch: 120%;
+  font-size: clamp(1.6rem, 1rem + 2.2vw, 3rem);
+  line-height: 0.95;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  color: var(--ink-key);
+}
+.dayflyer__head-act:hover .dayflyer__name {
+  text-decoration: underline;
+  text-decoration-thickness: 0.08em;
+}
+.dayflyer__slot {
+  font: 700 0.8125rem/1.3 var(--mono);
+  text-transform: uppercase;
+}
+.dayflyer__list {
+  display: grid;
+  align-content: start;
+  border-top: 2px solid var(--black);
+}
+.dayflyer__act {
+  border-bottom: 2px solid var(--black);
+}
+.dayflyer__act a {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.45rem 0.2rem 0.5rem;
+  text-decoration: none;
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 0.95;
+  letter-spacing: -0.015em;
+  transition: background-color 0.2s;
+}
+.dayflyer__act--headliner a {
+  font-size: clamp(2rem, 6.4cqi, 4.6rem);
+  font-stretch: 78%;
+}
+.dayflyer__act--feature a {
+  font-size: clamp(1.45rem, 4.4cqi, 3.2rem);
+  font-stretch: 84%;
+}
+.dayflyer__act--support a {
+  font-size: clamp(1.1rem, 2.5cqi, 1.9rem);
+  font-stretch: 108%;
+  font-weight: 800;
+}
+.dayflyer__when {
+  flex: none;
+  font: 700 0.75rem/1 var(--mono);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.dayflyer__act a:hover {
+  background: color-mix(in srgb, var(--ink-b) 60%, transparent);
+}
+.dayflyer__actname {
+  white-space: nowrap;
+  transition: translate 0.35s var(--ease-out);
+}
+.dayflyer__act a:hover .dayflyer__actname {
+  translate: 0.6rem 0;
+}
+.dayflyer__cta {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+
+/* ── Stages ───────────────────────────────────────────────────────────── */
+.stages-sec {
+  max-width: var(--sheet-max);
+  margin-inline: auto;
+  padding: clamp(4rem, 9vw, 8rem) var(--gutter) clamp(2rem, 5vw, 4rem);
+  display: grid;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  justify-items: start;
+}
+.stages {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 7rem minmax(15rem, 0.9fr) minmax(0, 2fr);
+  column-gap: clamp(1rem, 2vw, 2rem);
+  padding: clamp(1rem, 2.5vw, 2rem) clamp(1rem, 2.5vw, 2rem) clamp(1.25rem, 2.5vw, 2rem);
+  background: var(--grain), var(--stock);
+  box-shadow: 0 10px 30px -10px rgb(40 30 20 / 0.4);
+  rotate: -0.4deg;
+}
+.stages > li {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  align-items: center;
+}
+.stages__axis {
+  padding-bottom: 0.6rem;
+}
+.stages__ticks {
+  grid-column: 3;
+  position: relative;
+  height: 1rem;
+  font: 700 0.75rem/1 var(--mono);
+}
+.stages__ticks span {
+  position: absolute;
+  left: var(--at);
+  translate: -50% 0;
+}
+.stages__ticks span:first-child {
+  translate: 0 0;
+}
+.stages__ticks span:last-child {
+  translate: -100% 0;
+}
+.stage {
+  padding: 0.9rem 0;
+  border-top: 2.5px solid var(--black);
+}
+.stage__code {
+  font-weight: 900;
+  font-stretch: 150%;
+  font-size: clamp(3.5rem, 6vw, 6.5rem);
+  line-height: 0.8;
+  text-align: center;
+}
+.stage__text {
+  display: grid;
+  gap: 0.3rem;
+}
+.stage__name {
+  font-weight: 900;
+  font-stretch: 125%;
+  font-size: clamp(1.35rem, 1rem + 1vw, 2.2rem);
+  line-height: 1;
+  text-transform: uppercase;
+}
+.stage__time {
+  display: none;
+  font: 700 0.8125rem/1 var(--mono);
+}
+.stage__blurb {
+  max-width: 40ch;
+  font-size: 0.9375rem;
+}
+/* Opening hours as a printed bar on one shared 12:00 to 06:00 axis. */
+.stage__track {
+  position: relative;
+  align-self: stretch;
+  min-height: 3.6rem;
+  background: repeating-linear-gradient(90deg, color-mix(in srgb, var(--black) 22%, transparent) 0 1px, transparent 1px calc(100% / 6));
+}
+.stage__bar {
+  position: absolute;
+  top: 50%;
+  left: var(--c0);
+  width: calc(var(--c1) - var(--c0));
+  height: clamp(2.4rem, 4vw, 3.4rem);
+  translate: 0 -50%;
+  display: flex;
+  align-items: center;
+  padding-inline: 0.6rem;
+  background:
+    radial-gradient(circle, var(--ink-a) 40%, transparent 42%) 0 0 / 6px 6px,
+    color-mix(in srgb, var(--ink-b) 85%, var(--stock));
+  border: 2.5px solid var(--black);
+}
+.stage:nth-child(odd) .stage__bar {
+  background:
+    radial-gradient(circle, var(--ink-b) 40%, transparent 42%) 0 0 / 6px 6px,
+    color-mix(in srgb, var(--ink-a) 32%, var(--stock));
+}
+.stage__hours {
+  padding: 0.25rem 0.5rem;
+  background: var(--black);
+  color: var(--stock);
+  font: 700 0.75rem/1 var(--mono);
+  white-space: nowrap;
+}
+
+/* ── Closer ───────────────────────────────────────────────────────────── */
+.closer {
+  max-width: var(--sheet-max);
+  margin-inline: auto;
+  padding: clamp(3rem, 7vw, 6rem) var(--gutter) 0;
+}
+.ticket--closer {
+  rotate: -0.8deg;
+}
+.closer__title {
+  font-weight: 900;
+  font-stretch: 130%;
+  font-size: clamp(2.6rem, 1rem + 6vw, 7.5rem);
+  line-height: 0.86;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+  color: var(--ink-key);
+}
+.closer__copy {
+  max-width: 48ch;
+  margin-top: 1.25rem;
+  font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
+}
+
+/* ── Hand-set letters on first load (once, motion allowed) ────────────── */
+@media (prefers-reduced-motion: no-preference) {
+  html:not([data-still]) .hero__l {
+    animation: set-letter 0.9s var(--ease-out) both;
+    animation-delay: calc(0.08s + var(--n) * 0.07s);
+  }
+  html:not([data-still]) .bill__row {
+    animation: feed-in 0.8s var(--ease-out) both;
+    animation-delay: calc(0.45s + var(--r, 0) * 0.06s);
+  }
+}
+/* Entrances move ink, never hide it: content is painted from the first frame. */
+@keyframes set-letter {
+  from {
+    translate: 0 0.09em;
+    rotate: calc(-5deg + var(--n) * 2.5deg);
+  }
+}
+@keyframes feed-in {
+  from {
+    translate: -0.35em 0;
+  }
+}
+
+/* ── Smaller sheets ───────────────────────────────────────────────────── */
+@media (max-width: 1100px) {
+  .stages {
+    grid-template-columns: 5rem minmax(0, 1fr);
+    rotate: 0deg;
+  }
+  .stages__axis > span:nth-child(-n + 2) {
+    display: none;
+  }
+  .stages__ticks {
+    grid-column: 2;
+  }
+  .stage__code {
+    grid-row: span 2;
+  }
+  .stage__track {
+    grid-column: 2;
+    margin-top: 0.6rem;
+  }
+}
+@media (max-width: 900px) {
+  .hero__flyer {
+    --stub: 0px;
+    max-width: none;
+    grid-template-columns: minmax(0, 1fr);
+    padding: 0;
+    rotate: 0deg;
+  }
+  .hero__title {
+    grid-column: 1;
+    font-size: 23.5cqi;
+    margin: 5cqi 0 0 3cqi;
+  }
+  .hero__sun {
+    top: -8cqi;
+    right: -14cqi;
+    width: 78cqi;
+  }
+  .hero__strap {
+    grid-column: 1;
+    margin-left: 4cqi;
+    font-size: 0.6875rem;
+    letter-spacing: 0.12em;
+  }
+  .bill {
+    grid-column: 1;
+    padding-inline: 4cqi;
+  }
+  .bill__row--1 { font-size: 14.2cqi; }
+  .bill__row--2 { font-size: 10.4cqi; }
+  .bill__row--3 { font-size: 8.3cqi; }
+  .bill__row--4 { font-size: 9.8cqi; }
+  .bill__rest { font-size: 5.2cqi; }
+  .hero__info {
+    grid-column: 1;
+    grid-row: 4;
+    padding: 0 4cqi 1.5rem;
+  }
+  .hero__stub {
+    grid-column: 1;
+    grid-row: 5;
+    padding: 1.5rem 4cqi 1.5rem;
+  }
+  .hero__stub::before {
+    top: -6px;
+    left: 0;
+    right: 0;
+    bottom: auto;
+    width: auto;
+    height: 12px;
+    background: radial-gradient(circle at 8px 6px, var(--stock) 3.2px, transparent 3.8px) 0 0 / 16px 12px repeat-x;
+  }
+  /* One primary action on phones: the sticky strip carries it, the stub keeps its print. */
+  .hero__stub .stub__cta {
+    display: none;
+  }
+  .hero__stub .barcode {
+    width: 9rem;
+  }
+  .loop__sheet {
+    grid-template-columns: 1fr;
+    rotate: 0deg;
+  }
+  .loop__visual {
+    width: min(100%, 34rem);
+    justify-self: center;
+  }
+  .dayflyer {
+    position: relative;
+    top: auto;
+  }
+  .dayflyer__sheet,
+  .dayflyer:nth-child(2) .dayflyer__sheet {
+    rotate: 0deg;
+  }
+  .dayflyer__body {
+    grid-template-columns: 1fr;
+  }
+  .dayflyer__portrait {
+    max-width: 20rem;
+  }
+  .ticket--closer {
+    rotate: 0deg;
+  }
+}
+@media (max-width: 560px) {
+  .stages {
+    grid-template-columns: 3.4rem minmax(0, 1fr);
+  }
+  .stage__code {
+    font-size: 3rem;
+  }
+  .stages > .stages__axis {
+    display: none;
+  }
+  .stage__hours {
+    display: none;
+  }
+  .stage__time {
+    display: block;
+  }
+  .stage__bar {
+    height: 1.6rem;
+  }
+}
+

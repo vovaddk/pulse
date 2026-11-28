@@ -1,0 +1,60 @@
+/* Paper feeds, it doesn't fade: the old sheet leaves downward, the new one feeds in from the top. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+  ::view-transition-old(root) {
+    animation: 0.32s cubic-bezier(0.5, 0, 0.75, 0) both sheet-out;
+  }
+  ::view-transition-new(root) {
+    animation: 0.55s var(--ease-out) 0.08s both sheet-in;
+  }
+  ::view-transition-group(masthead) {
+    animation-duration: 0s;
+  }
+}
+/* Still mode opts out of the page transition even when the OS allows motion. */
+html[data-still] ::view-transition-old(root),
+html[data-still] ::view-transition-new(root) {
+  animation: none;
+}
+@keyframes sheet-out {
+  to {
+    translate: 0 8vh;
+    rotate: 1.5deg;
+    opacity: 0;
+  }
+}
+@keyframes sheet-in {
+  from {
+    translate: 0 -12vh;
+    rotate: -2deg;
+    opacity: 0;
+  }
+}
+
+/* Portrait plates print slightly out of register, then fall in when the sheet settles. */
+.portrait {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--ink-b) 16%, var(--stock));
+}
+.portrait canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: multiply;
+}
+.portrait__b {
+  translate: calc(2px + var(--mx) * 3px + var(--drift) * 0.5px) calc(-1px + var(--my) * 2px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:not([data-still]) .portrait canvas {
+    transition: opacity 0.6s var(--ease-out);
+  }
+  html:not([data-still]) .portrait:not(.is-printed) canvas {
+    opacity: 0;
+  }
+}

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- @include head -->
+<title>Info, map and FAQ · PULSE 2027 (fictional festival)</title>
+<meta name="description" content="Site map of Harbour Works, how to get to Port Veyra, access and answers to common questions for PULSE 2027, a fictional electronic music festival.">
+<meta property="og:title" content="Info · PULSE 2027">
+<script type="module" src="/src/pages/info.ts"></script>
+</head>
+<body data-page="info" data-day="sat">
+<!-- @include header -->
+<main id="main" class="page">
+  <header class="pagehead">
+    <h1 class="pagehead__title" style="--fit:25"><op class="stretch">Info</op></h1>
+    <div class="pagehead__side">
+      <p class="pagehead__lede">Harbour Works is a decommissioned shipyard on the edge of Port Veyra: four stages, one quay, a ten-minute walk from the station. Everything here is fictional.</p>
+      <nav class="jump" aria-label="On this page">
+        <a href="#map">Site map</a><a href="#travel">Getting there</a><a href="#access">Access</a><a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="map" class="mapsheet" aria-labelledby="map-h">
+    <h2 id="map-h" class="section-title"><op>Site map</op></h2>
+    <figure class="map">
+      <svg class="map__svg" viewBox="0 0 1000 620" role="img" aria-labelledby="map-title map-desc">
+        <title id="map-title">Site map of Harbour Works</title>
+        <desc id="map-desc">The harbour water runs along the south and east. The main gate is in the north-west, off Station Road. The Foundry casting hall sits in the middle, the Greenhouse to its west, the Tide stage on the quay edge to the south, and the Hangar boat shed by the east dock. The ferry pier is in the south-east, the Quayside camp in the north-east.</desc>
+        <defs>
+          <pattern id="dots-a" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(15)"><circle cx="4.5" cy="4.5" r="2.6" fill="var(--ink-a)"/></pattern>
+          <pattern id="dots-a-fine" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(15)"><circle cx="3.5" cy="3.5" r="1.3" fill="var(--ink-a)"/></pattern>
+          <pattern id="dots-b" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(75)"><circle cx="4" cy="4" r="2.4" fill="var(--ink-b)"/></pattern>
+          <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3" height="10" fill="var(--ink-b)"/></pattern>
+        </defs>
+        <!-- water -->
+        <path d="M0 470 C160 450 250 520 420 505 C560 492 640 540 760 520 L800 520 L800 300 C820 220 880 180 1000 170 L1000 620 L0 620 Z" fill="url(#dots-a)" class="map__water"/>
+        <path d="M0 470 C160 450 250 520 420 505 C560 492 640 540 760 520 L800 520 L800 300 C820 220 880 180 1000 170" fill="none" stroke="var(--black)" stroke-width="3"/>
+        <!-- roads -->
+        <path d="M0 70 H1000" stroke="var(--black)" stroke-width="2" stroke-dasharray="10 8" fill="none"/>
+        <text x="20" y="58" class="map__road">STATION ROAD →</text>
+        <!-- buildings -->
+        <g class="map__place">
+          <rect x="330" y="150" width="270" height="200" fill="url(#dots-b)" stroke="var(--black)" stroke-width="3"/>
+          <text x="465" y="262" class="map__big" text-anchor="middle">F</text>
+          <text x="465" y="300" class="map__lab" text-anchor="middle">FOUNDRY</text>
+        </g>
+        <g class="map__place">
+          <rect x="90" y="190" width="170" height="130" rx="65" fill="url(#hatch)" stroke="var(--black)" stroke-width="3"/>
+          <text x="175" y="262" class="map__big" text-anchor="middle">G</text>
+          <text x="175" y="345" class="map__lab" text-anchor="middle">GREENHOUSE</text>
+        </g>
+        <g class="map__place">
+          <path d="M360 420 L560 420 L600 470 L320 470 Z" fill="var(--ink-b)" stroke="var(--black)" stroke-width="3"/>
+          <text x="460" y="458" class="map__big map__big--sm" text-anchor="middle">T</text>
+          <text x="460" y="402" class="map__lab" text-anchor="middle">TIDE (OPEN AIR)</text>
+        </g>
+        <g class="map__place">
+          <rect x="650" y="300" width="130" height="190" fill="var(--black)"/>
+          <text x="715" y="410" class="map__big map__big--inv" text-anchor="middle">H</text>
+          <text x="715" y="290" class="map__lab" text-anchor="middle">HANGAR</text>
+        </g>
+        <!-- camp -->
+        <g class="map__place">
+          <rect x="700" y="100" width="250" height="60" fill="none" stroke="var(--black)" stroke-width="2.5" stroke-dasharray="6 5"/>
+          <text x="825" y="137" class="map__lab" text-anchor="middle">QUAYSIDE CAMP</text>
+        </g>
+        <!-- gate -->
+        <g class="map__place">
+          <rect x="40" y="82" width="120" height="38" fill="var(--black)"/>
+          <text x="100" y="107" class="map__lab map__lab--inv" text-anchor="middle">MAIN GATE</text>
+        </g>
+        <!-- ferry -->
+        <g class="map__place">
+          <rect x="840" y="430" width="140" height="14" fill="var(--black)"/>
+          <text x="910" y="470" class="map__lab map__lab--inv-bg" text-anchor="middle">FERRY PIER</text>
+        </g>
+        <!-- points -->
+        <g class="map__pts">
+          <circle cx="285" cy="390" r="14" fill="var(--stock)" stroke="var(--black)" stroke-width="2.5"/><text x="285" y="395" text-anchor="middle" class="map__pt">+</text>
+          <circle cx="620" cy="120" r="14" fill="var(--stock)" stroke="var(--black)" stroke-width="2.5"/><text x="620" y="125" text-anchor="middle" class="map__pt">W</text>
+          <circle cx="250" cy="120" r="14" fill="var(--stock)" stroke="var(--black)" stroke-width="2.5"/><text x="250" y="125" text-anchor="middle" class="map__pt">W</text>
+          <circle cx="630" cy="250" r="14" fill="var(--stock)" stroke="var(--black)" stroke-width="2.5"/><text x="630" y="255" text-anchor="middle" class="map__pt">Q</text>
+          <circle cx="300" cy="140" r="14" fill="var(--stock)" stroke="var(--black)" stroke-width="2.5"/><text x="300" y="145" text-anchor="middle" class="map__pt">L</text>
+        </g>
+        <!-- north -->
+        <g transform="translate(940 40)"><path d="M0 -22 L9 10 L0 4 L-9 10 Z" fill="var(--black)"/><text y="30" text-anchor="middle" class="map__pt">N</text></g>
+      </svg>
+      <figcaption class="map__legend">
+        <ul>
+          <li><b>F</b> Foundry · 19:00–03:00</li>
+          <li><b>T</b> Tide · 15:00–23:30</li>
+          <li><b>H</b> Hangar · 23:00–06:00</li>
+          <li><b>G</b> Greenhouse · 12:00–21:00</li>
+          <li><b>+</b> First aid and welfare</li>
+          <li><b>W</b> Free water</li>
+          <li><b>Q</b> Quiet room</li>
+          <li><b>L</b> Lockers</li>
+        </ul>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section id="travel" class="infogrid" aria-labelledby="travel-h">
+    <h2 id="travel-h" class="section-title"><op>Getting there</op></h2>
+    <div class="infogrid__cols">
+      <article class="infocard">
+        <h3>By train</h3>
+        <p>Port Veyra Central is a ten-minute walk from the main gate: out of the station, left onto Station Road, follow the printed banners. Extra late trains run until 02:30 all three nights.</p>
+      </article>
+      <article class="infocard">
+        <h3>By ferry</h3>
+        <p>The harbour ferry stops at the festival pier every twenty minutes from 11:00 to 01:00. Show your wristband for the free return trip.</p>
+      </article>
+      <article class="infocard">
+        <h3>By bike</h3>
+        <p>Guarded bike parking for 2,000 bikes sits next to the main gate, free with any ticket. There is no car parking on site.</p>
+      </article>
+      <article class="infocard">
+        <h3>Night buses</h3>
+        <p>The N7 and N9 leave from Station Road every fifteen minutes between 02:00 and 07:00 and cover the whole of Port Veyra.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="access" class="infogrid" aria-labelledby="access-h">
+    <h2 id="access-h" class="section-title"><op>Access</op></h2>
+    <div class="infogrid__cols">
+      <article class="infocard">
+        <h3>Step-free site</h3>
+        <p>The whole quay is level concrete. Every stage has a raised viewing platform with step-free access and seats, plus accessible toilets beside it.</p>
+      </article>
+      <article class="infocard">
+        <h3>Quiet room</h3>
+        <p>A calm, dim room behind the Foundry, open from noon until the last set, with water and people trained to help.</p>
+      </article>
+      <article class="infocard">
+        <h3>Strobe-free Greenhouse</h3>
+        <p>The Greenhouse runs no strobes or rapid flashing lights. Other stages post their lighting notes at the entrance.</p>
+      </article>
+      <article class="infocard">
+        <h3>Personal assistants</h3>
+        <p>If you need someone with you, their ticket is free. Ask at the main gate box office with your own ticket.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="faq" class="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h" class="section-title"><op>Questions</op></h2>
+    <div class="faq__list">
+      <details class="faq__item" name="faq">
+        <summary>Is PULSE a real festival?</summary>
+        <p>No. PULSE, Harbour Works, Port Veyra and every artist on this site are invented for a design and front-end portfolio. Nothing is for sale.</p>
+      </details>
+      <details class="faq__item" name="faq">
+        <summary>What is the age limit?</summary>
+        <p>18 and over on all three days. Bring photo ID; the wristband is only fitted after it is checked.</p>
+      </details>
+      <details class="faq__item" name="faq">
+        <summary>Can I leave and come back in?</summary>
+        <p>Yes. Your wristband gives you re-entry any time during opening hours. Don't take it off: a cut wristband can't be replaced on the day.</p>
+      </details>
+      <details class="faq__item" name="faq">
+        <summary>Is the site cashless?</summary>
+        <p>Yes. Bars and food stalls take cards and phones. There is a top-up desk by the main gate if you'd rather load a prepaid card with cash.</p>
+      </details>
+      <details class="faq__item" name="faq">
+        <summary>Do you have earplugs?</summary>
+        <p>Free earplugs are at every bar and the first aid point. The Foundry is loud; please use them.</p>
+      </details>
+      <details class="faq__item" name="faq">
+        <summary>What if it rains?</summary>
+        <p>Foundry, Hangar and Greenhouse are indoors. Tide is open air with a covered booth; sets go ahead unless there is lightning.</p>
+      </details>
+      <details class="faq__item" name="faq">
+        <summary>What can I bring?</summary>
+        <p>An empty refillable bottle, sun cream, a small bag. No glass, no chairs, no professional cameras.</p>
+      </details>
+      <details class="faq__item" name="faq">
+        <summary>How does "My schedule" work?</summary>
+        <p>Star sets on the line-up or schedule pages. Your stars are saved in this browser only; nothing is sent anywhere, and clearing your browser data clears them.</p>
+      </details>
+    </div>
+  </section>
+</main>
+<!-- @include footer -->
+</body>
+</html>

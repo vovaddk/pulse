@@ -1,0 +1,15 @@
+node_modules/
+/dist/
+/test-results/
+/playwright-report/
+/.lighthouse/
+*.log
+.DS_Store
+# Impeccable runtime folders (the config, surface briefs and design files are committed)
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/review/
+.impeccable/hook.cache.json
+.impeccable/config.local.json
+.impeccable/decision-payload.json
+.claude/

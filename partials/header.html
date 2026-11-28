@@ -1,0 +1,20 @@
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="masthead__logo" href="%BASE%"><span class="masthead__word">PULSE</span><span class="masthead__yr">/27</span><span class="sr-only"> 2027, home</span></a>
+  <nav class="masthead__nav" aria-label="Main">
+    <a data-nav="lineup" href="%BASE%lineup/">Line-up</a>
+    <a data-nav="schedule" href="%BASE%schedule/">Schedule<span class="navcount" data-nav-count hidden></span></a>
+    <a data-nav="tickets" href="%BASE%tickets/">Tickets</a>
+    <a data-nav="info" href="%BASE%info/">Info</a>
+  </nav>
+  <div class="masthead__tools">
+    <button type="button" class="deck" data-play>
+      <svg class="deck__icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path class="deck__tri" d="M5 3.5v13l11-6.5z"/><path class="deck__sq" d="M4.5 4.5h11v11h-11z"/></svg>
+      <canvas class="deck__meter" width="44" height="22" aria-hidden="true"></canvas>
+      <span class="deck__label" data-play-label>Play the loop</span>
+    </button>
+    <button type="button" class="tool" data-mute aria-pressed="false" hidden>Mute</button>
+    <button type="button" class="tool" data-still aria-pressed="false" title="Stop all motion on the page">Still</button>
+  </div>
+</header>
+<p class="sr-only" role="status" aria-live="polite" data-announce></p>

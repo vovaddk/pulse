@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- @include head -->
+<title>PULSE 2027 · Three days of electronic music at Harbour Works (fictional festival)</title>
+<meta name="description" content="PULSE is a fictional three-day electronic music festival: 36 acts on four stages at Harbour Works, Port Veyra, 18–20 June 2027. A design portfolio piece.">
+<meta property="og:title" content="PULSE 2027 · fictional electronic music festival">
+<script type="module" src="/src/pages/home.ts"></script>
+</head>
+<body data-page="home" data-day="fri">
+<!-- @include header -->
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="flyer hero__flyer">
+      <div class="hero__sun" aria-hidden="true"><canvas class="sun" data-sun="hero"></canvas></div>
+      <h1 id="hero-title" class="hero__title">
+        <span class="sr-only">PULSE 2027</span>
+        <span class="hero__word" aria-hidden="true"><span class="hero__l" style="--n:0" data-l="P"><span>P</span></span><span class="hero__l" style="--n:1" data-l="U"><span>U</span></span><span class="hero__l" style="--n:2" data-l="L"><span>L</span></span><span class="hero__l" style="--n:3" data-l="S"><span>S</span></span><span class="hero__l" style="--n:4" data-l="E"><span>E</span></span></span>
+      </h1>
+      <p class="hero__strap"><span>2027</span><span>3 days</span><span>4 stages</span><span><!-- @render act-count --> acts</span></p>
+      <!-- @render home-headliners -->
+      <div class="hero__info">
+        <p class="hero__dates">Fri 18 – Sun 20 June 2027</p>
+        <p class="hero__site">Harbour Works,<br>Port Veyra</p>
+        <ul class="hero__stages" aria-label="Stages">
+          <li>Foundry</li><li>Tide</li><li>Hangar</li><li>Greenhouse</li>
+        </ul>
+        <button type="button" class="btn btn--line hero__play" data-play><span data-play-label>Play the loop</span></button>
+      </div>
+      <aside class="stub hero__stub" aria-label="Tickets">
+        <p class="stub__no">Nº 004127<br>Admit one</p>
+        <a class="btn btn--ink stub__cta" href="%BASE%tickets/"><span>Get tickets</span></a>
+        <p class="stub__from">Weekend from €219<br>Day from €89</p>
+        <a class="stub__alt" href="%BASE%lineup/">See the full line-up</a>
+        <p class="stub__when">18—20 Jun 2027<br>Harbour Works</p>
+        <span class="barcode" aria-hidden="true"></span>
+      </aside>
+    </div>
+  </section>
+
+  <!-- @render tape -->
+
+  <section class="loop" aria-labelledby="loop-h" data-day="sat">
+    <div class="loop__sheet">
+      <div class="loop__visual" aria-hidden="true"><canvas class="sun sun--big" data-sun="loop"></canvas></div>
+      <div class="loop__notes">
+        <h2 id="loop-h" class="loop__title"><op>Hear it before</op> <op>you go</op></h2>
+        <p class="loop__lede">The loop is built in this browser tab while you listen: a kick, a clap, a rolling bass line and a slow chord, all synthesised with Web Audio. No recordings, nothing downloaded.</p>
+        <dl class="label loop__spec">
+          <div><dt>Tempo</dt><dd>126 BPM</dd></div>
+          <div><dt>Key</dt><dd>A minor</dd></div>
+          <div><dt>Length</dt><dd>8 bars</dd></div>
+        </dl>
+        <div class="loop__controls">
+          <button type="button" class="btn btn--ink" data-play><span data-play-label>Play the loop</span></button>
+          <button type="button" class="btn btn--line" data-mute aria-pressed="false" hidden>Mute</button>
+        </div>
+        <p class="loop__note">The halftone screen listens to the bass, the mids and the top end. It never flashes: dots grow and shrink, the inks stay put.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="days" aria-labelledby="days-h">
+    <h2 id="days-h" class="section-title"><op>Three days,</op> <op>three inks</op></h2>
+    <p class="section-lede">Each day of PULSE is printed in its own pair of inks, and your wristband matches.</p>
+    <div class="days__stack">
+      <!-- @render home-days -->
+    </div>
+  </section>
+
+  <!-- @render tape-alt -->
+
+  <section class="stages-sec" aria-labelledby="stages-h">
+    <h2 id="stages-h" class="section-title"><op>Four stages,</op> <op>one harbour</op></h2>
+    <ol class="stages">
+      <!-- @render home-stages -->
+    </ol>
+    <a class="btn btn--line" href="%BASE%info/#map">Open the site map</a>
+  </section>
+
+  <section class="closer" aria-labelledby="closer-h">
+    <div class="ticket ticket--closer">
+      <div class="ticket__main">
+        <h2 id="closer-h" class="closer__title">Three days.<br>One wristband.</h2>
+        <p class="closer__copy">Weekend tickets cover all four stages, Friday noon to Monday sunrise. Day tickets are colour-coded to their day.</p>
+      </div>
+      <div class="ticket__stub">
+        <p class="stub__no">Nº 004128</p>
+        <a class="btn btn--ink" href="%BASE%tickets/"><span>Get tickets</span></a>
+        <p class="stub__from">From €89</p>
+      </div>
+    </div>
+  </section>
+</main>
+<!-- @include footer -->
+</body>
+</html>
